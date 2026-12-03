@@ -5,6 +5,8 @@ This repository contains a list of accessories for the avatars I use to construc
 Reconstructing characters from popular games, especially those in the gacha niche, is NOT a cheap hobby; It is financially and mentally taxing because the avatars I use contain 2+ accessories of the same category. For example, Avatar A may have 2 front accessories, or Avatar B may have 3 shoulder accessories.
 These avatars may use a combination of the classic Shirt/T-shirt/Pants clothing, alongside the modern Rthro clothing. The latter clothing may not wrap around the blocky limbs perfectly, so exercise caution.
 
+**NOTE (PUBLISHED 3 December 2026)**: If I submit a custom avatar to the repository, be sure to check the comments attached under the Commits. You will have the complete list of accessories used for that avatar.
+
 # 2. Important Note
 Occasionally, creating these avatars mandate switching between the Roblox webpage and the native launcher instances because some functionalities are not present in both in the avatar customization.
 - Roblox launcher: Has accessory adjustment tool
